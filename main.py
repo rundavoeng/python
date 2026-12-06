@@ -85,5 +85,7 @@ print("Fail:", (df["result"] == "Fail").sum())
 print("Average Attendance:", round(df["attendance"].mean(), 2), "%")
 print("Hello World")
 print("Ke mk vinh ort")
+print("Ke unblock ort")
+
 
 print("\nCharts saved successfully in charts folder!")
